@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Train Detail — Railly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header class="site-header fixed">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ExpressRail home">
+          <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" fill-rule="evenodd"><rect width="24" height="24" rx="6" fill="#072a6b"></rect><path d="M7 12h10" stroke="#ffd54a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+          <span class="brand-text">ExpressRail</span>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="train-detail.html" class="active">Trains</a>
+          <a href="help.html">Help</a>
+          <a href="auth.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container page">
+      <section class="train-header card">
+        <div class="train-main">
+          <div class="train-title">
+            <h1>Coastal Express <span class="muted">(CE-123)</span></h1>
+            <div class="route">📍 Mumbai Central → Pune Junction</div>
+          </div>
+
+          <div class="train-times">
+            <div class="time-block">
+              <div class="icon">⏰</div>
+              <div>
+                <div class="time">08:15</div>
+                <div class="small muted">Departs • Mumbai Central</div>
+              </div>
+            </div>
+
+            <div class="time-block">
+              <div class="icon">⏰</div>
+              <div>
+                <div class="time">12:20</div>
+                <div class="small muted">Arrives • Pune Junction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seat-grid">
+        <h2>Seat types & fares</h2>
+        <div class="grid-cards">
+          <div class="seat-card">
+            <div class="seat-top">
+              <div class="seat-name">Sleeper</div>
+              <div class="fare">₹499</div>
+            </div>
+            <div class="seat-body">
+              <div class="small">Available: <strong>12</strong></div>
+            </div>
+            <div class="seat-actions">
+              <a class="btn-primary" href="booking.html?train=CE-123&class=sleeper">Book Now</a>
+            </div>
+          </div>
+
+          <div class="seat-card">
+            <div class="seat-top">
+              <div class="seat-name">3AC</div>
+              <div class="fare">₹899</div>
+            </div>
+            <div class="seat-body">
+              <div class="small">Available: <strong>6</strong></div>
+            </div>
+            <div class="seat-actions">
+              <a class="btn-primary" href="booking.html?train=CE-123&class=3ac">Book Now</a>
+            </div>
+          </div>
+
+          <div class="seat-card">
+            <div class="seat-top">
+              <div class="seat-name">2AC</div>
+              <div class="fare">₹1299</div>
+            </div>
+            <div class="seat-body">
+              <div class="small">Available: <strong>3</strong></div>
+            </div>
+            <div class="seat-actions">
+              <a class="btn-primary" href="booking.html?train=CE-123&class=2ac">Book Now</a>
+            </div>
+          </div>
+
+          <div class="seat-card">
+            <div class="seat-top">
+              <div class="seat-name">1AC</div>
+              <div class="fare">₹1999</div>
+            </div>
+            <div class="seat-body">
+              <div class="small">Available: <strong>1</strong></div>
+            </div>
+            <div class="seat-actions">
+              <a class="btn-primary" href="booking.html?train=CE-123&class=1ac">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timetable card">
+        <button class="accordion-toggle" aria-expanded="false">Show Timetable</button>
+        <div class="accordion-panel" hidden style="overflow:auto;">
+          <table class="timetable-table">
+            <thead><tr><th>Station</th><th>Arrive</th><th>Depart</th><th>Halt</th></tr></thead>
+            <tbody>
+                <tr><td>Mumbai Central</td><td>—</td><td>08:15</td><td>—</td></tr>
+                <tr><td>Thane</td><td>09:05</td><td>09:07</td><td>2m</td></tr>
+                <tr><td>Kalyan</td><td>09:42</td><td>09:45</td><td>3m</td></tr>
+                <tr><td>Pune Junction</td><td>12:20</td><td>—</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <strong>ExpressRail</strong>
+          <div class="small">Your trusted railway booking partner for fast and easy travel.</div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html" rel="noopener noreferrer">Home</a>
+          <a href="train-detail.html" rel="noopener noreferrer">Trains</a>
+          <a href="help.html" rel="noopener noreferrer">Help</a>
+          <a href="auth.html" rel="noopener noreferrer">Contact</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:raniachheylal24@navgurukul.org" rel="noopener noreferrer">raniachheylal24@navgurukul.org</a>
+          <a href="tel:+919311831213" rel="noopener noreferrer">+91 93118 31213</a>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <a href="https://instagram.com/r.kumari_17" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/RaniKumari" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+      <div class="container" style="text-align:center;margin-top:14px;color:var(--footer-text);font-size:0.95rem">© 2025 ExpressRail. All Rights Reserved.</div>
+    </footer>
+
+    <script src="nav.js"></script>
+    <script>
+      // update year only if element exists (guard to avoid runtime errors)
+      (function(){
+        const yearEl = document.getElementById('year');
+        if(yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // accordion toggle: make robust against missing elements
+        const btn = document.querySelector('.accordion-toggle');
+        const panel = document.querySelector('.accordion-panel');
+        if(btn && panel){
+          btn.addEventListener('click', ()=>{
+            const open = !(btn.getAttribute('aria-expanded')==='true');
+            btn.setAttribute('aria-expanded', String(open));
+            if(open){
+              panel.hidden = false;
+              btn.textContent = 'Hide Timetable';
+            } else {
+              panel.hidden = true;
+              btn.textContent = 'Show Timetable';
+            }
+            // keep focus on the button for keyboard users
+            btn.focus();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

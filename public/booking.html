@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Booking — Railly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header class="site-header fixed">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="ExpressRail home">
+          <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" fill-rule="evenodd"><rect width="24" height="24" rx="6" fill="#072a6b"></rect><path d="M7 12h10" stroke="#ffd54a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+          <span class="brand-text">ExpressRail</span>
+        </a>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="train-detail.html">Trains</a>
+          <a href="help.html">Help</a>
+          <a href="auth.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container page">
+      <h1>Booking</h1>
+      <p class="small">Select seats, enter passenger details, and confirm your booking.</p>
+
+      <div class="booking-row">
+        <div class="booking-card booking-left">
+          <h3>Seat selection</h3>
+          <div class="seat-map" id="seatMap" aria-live="polite">
+            <!-- seats injected by JS -->
+          </div>
+          <div class="seat-actions">
+            <div class="seat-info" id="seatSummary">Selected Seats: — | Total Fare: ₹0</div>
+            <div style="margin-left:auto">
+              <button id="clearSeats" class="btn-ghost">Clear</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card booking-right">
+          <h3>Passenger information</h3>
+          <div id="passengers" class="passengers">
+            <div class="muted small">Select seats to add passenger forms automatically.</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <button id="toConfirm" class="btn-primary" disabled>Proceed to Confirmation</button>
+          </div>
+
+          <hr style="margin:18px 0">
+
+          <h3>Confirmation</h3>
+          <div class="confirm-list" id="confirmList">
+            <!-- confirmation rows -->
+          </div>
+          <div class="confirm-actions">
+            <button id="confirmBooking" class="btn-primary" disabled>Confirm Booking</button>
+            <button id="cancelBooking" class="btn-ghost">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <strong>ExpressRail</strong>
+            <div class="small">Your trusted railway booking partner for fast and easy travel.</div>
+          </div>
+          <div>
+            <h4>Quick Links</h4>
+            <a href="index.html" rel="noopener noreferrer">Home</a>
+            <a href="train-detail.html" rel="noopener noreferrer">Trains</a>
+            <a href="help.html" rel="noopener noreferrer">Help</a>
+            <a href="auth.html" rel="noopener noreferrer">Contact</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="mailto:raniachheylal24@navgurukul.org" rel="noopener noreferrer">raniachheylal24@navgurukul.org</a>
+            <a href="tel:+919311831213" rel="noopener noreferrer">+91 93118 31213</a>
+          </div>
+          <div>
+            <h4>Follow</h4>
+            <a href="https://instagram.com/r.kumari_17" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/RaniKumari" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </div>
+        </div>
+        <div class="container" style="text-align:center;margin-top:14px;color:var(--footer-text);font-size:0.95rem">© 2025 ExpressRail. All Rights Reserved.</div>
+    </footer>
+
+    <script src="booking.js"></script>
+  </body>
+</html>

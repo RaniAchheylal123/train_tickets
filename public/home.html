@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Train Search</title>
+		<!-- Use an easy-to-read modern font (falls back to system sans) -->
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="home.css" />
+	</head>
+	<body>
+								<header class="site-header fixed">
+									<div class="container header-inner">
+										<a class="brand" href="index.html" aria-label="ExpressRail home">
+											<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" fill-rule="evenodd"><rect width="24" height="24" rx="6" fill="#072a6b"></rect><path d="M7 12h10" stroke="#ffd54a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></g></svg>
+											<span class="brand-text">ExpressRail</span>
+										</a>
+
+										<!-- mobile menu button -->
+										<button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+										<nav class="nav" id="primaryNav" aria-label="Primary navigation">
+											<a href="index.html">Home</a>
+											<a href="train-detail.html">Trains</a>
+											<a href="help.html">Help</a>
+											<a href="auth.html">Contact</a>
+										</nav>
+									</div>
+								</header>
+
+	<main class="container main-grid page">
+			<section class="hero">
+				<h1 class="hero-title">Find and book trains effortlessly</h1>
+				<p class="hero-sub">Fast search across routes, clear availability, and simple booking flow. Compare times and prices in one place.</p>
+				<ul class="hero-features">
+					<li>Search by station & date</li>
+					<li>Real-time availability</li>
+					<li>Mobile-friendly booking</li>
+				</ul>
+					<!-- Featured trains for quick access -->
+					<section class="featured-section">
+						<h2 style="margin-top:18px">Featured trains</h2>
+						<div id="featured" class="list-grid" aria-live="polite">
+							<!-- featured train cards injected here -->
+						</div>
+					</section>
+			</section>
+
+			<aside class="search-card" aria-labelledby="search-heading">
+				<h2 id="search-heading" class="card-title">Search trains</h2>
+				<form id="searchForm" class="search-form" aria-label="Search trains">
+					<div class="field-row">
+						<label for="from">From</label>
+						<input type="text" id="from" name="from" placeholder="City or Station" required autocomplete="off" />
+					</div>
+
+					<div class="field-row">
+						<label for="to">To</label>
+						<input type="text" id="to" name="to" placeholder="City or Station" required autocomplete="off" />
+					</div>
+
+					<div class="field-row">
+						<label for="date">Date</label>
+						<input type="date" id="date" name="date" required />
+					</div>
+
+					<div class="actions">
+						<button type="submit" id="searchBtn" class="btn-primary">Search</button>
+						<button type="button" id="clearBtn" class="btn-ghost">Clear</button>
+					</div>
+				</form>
+			</aside>
+
+			<section id="results" class="results" aria-live="polite">
+				<!-- results injected here -->
+			</section>
+		</main>
+
+			<footer class="site-footer">
+				<div class="container footer-grid">
+					<div class="footer-brand">
+						<strong>ExpressRail</strong>
+						<div class="small">Your trusted railway booking partner for fast and easy travel.</div>
+					</div>
+					<div>
+						<h4>Quick Links</h4>
+						<a href="index.html" rel="noopener noreferrer">Home</a>
+						<a href="train-detail.html" rel="noopener noreferrer">Trains</a>
+						<a href="help.html" rel="noopener noreferrer">Help</a>
+						<a href="auth.html" rel="noopener noreferrer">Contact</a>
+					</div>
+					<div>
+						<h4>Contact</h4>
+						<a href="mailto:raniachheylal24@navgurukul.org" rel="noopener noreferrer">raniachheylal24@navgurukul.org</a>
+						<a href="tel:+919311831213" rel="noopener noreferrer">+91 93118 31213</a>
+					</div>
+					<div>
+						<h4>Follow</h4>
+						<a href="https://instagram.com/r.kumari_17" target="_blank" rel="noopener noreferrer">Instagram</a>
+						<a href="https://www.facebook.com/RaniKumari" target="_blank" rel="noopener noreferrer">Facebook</a>
+					</div>
+				</div>
+				<div class="container" style="text-align:center;margin-top:14px;color:var(--footer-text);font-size:0.95rem">© 2025 ExpressRail. All Rights Reserved.</div>
+			</footer>
+
+				<script src="nav.js"></script>
+				<script>
+					// Small runtime to update year
+					document.getElementById('year').textContent = new Date().getFullYear();
+				</script>
+				<script src="home.js"></script>
+	</body>
+</html>
